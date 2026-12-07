@@ -1,0 +1,6 @@
+{
+  "name": "NEXCASH",
+  "description": "Aplikasi buku kas digital sederhana untuk UMKM bidang dagang dalam mencatat kas masuk, kas keluar, saldo otomatis, dan laporan keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
